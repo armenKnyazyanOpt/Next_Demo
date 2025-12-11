@@ -129,6 +129,7 @@
 
   ul {
     @apply list-disc list-inside;
+    list-style-type: none;
   }
 }
 
@@ -140,6 +141,9 @@
   }
 
   #explore-btn {
+    position: absolute;
+    left: calc(50% - 130px);
+
     @apply border-dark-200 bg-dark-100 flex w-fit cursor-pointer  rounded-full border px-8 py-3.5 max-sm:w-full text-center;
 
     a {
